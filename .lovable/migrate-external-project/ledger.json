@@ -17,15 +17,15 @@
   "capability": "application records",
   "source": "none attached; source app never reads or writes data",
   "outcome": "migrate",
-  "status": "pending",
-  "next_action": "Ask for CSV/JSON exports, or 'Skip for now'"
+  "status": "deferred",
+  "next_action": "User chose 'Skip for now'. Import if they attach the exports later"
  },
  {
   "capability": "auth identities",
   "source": "none attached; sign-in not connected in source",
   "outcome": "migrate",
-  "status": "pending",
-  "next_action": "Ask for a user export (IDs, emails); source app has no sign-in screen"
+  "status": "deferred",
+  "next_action": "User chose 'Skip for now'. Import if they attach the exports later"
  },
  {
   "capability": "authorization (owner/learner roles, row rules)",
