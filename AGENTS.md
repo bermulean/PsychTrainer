@@ -32,3 +32,4 @@ use the editor.
 ## Architecture
 - Each screen is its own route file inside one shared shell (`src/components/app-shell.tsx`); demo state that must survive navigation lives in `src/lib/app-state.tsx`, because reloading resets it until it is saved in the database.
 - The app is styled by hand-written classes in `src/styles.css`, without Tailwind's preflight reset, because preflight would change the migrated look.
+- Data and sign-in belong in the owner's own Supabase project, not Lovable Cloud, because the owner chose to use their own account; do not build new backend features on Cloud while the switch is pending.
