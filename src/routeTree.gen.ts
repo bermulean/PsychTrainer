@@ -10,33 +10,141 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AdministracionRouteImport } from './routes/administracion'
+import { Route as BibliotecaRouteImport } from './routes/biblioteca'
+import { Route as CasosRouteImport } from './routes/casos'
+import { Route as ComparadorRouteImport } from './routes/comparador'
+import { Route as EntrenamientoRouteImport } from './routes/entrenamiento'
+import { Route as EstadoMentalRouteImport } from './routes/estado-mental'
+import { Route as FormulacionRouteImport } from './routes/formulacion'
+import { Route as ProgresoRouteImport } from './routes/progreso'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AdministracionRoute = AdministracionRouteImport.update({
+  id: '/administracion',
+  path: '/administracion',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BibliotecaRoute = BibliotecaRouteImport.update({
+  id: '/biblioteca',
+  path: '/biblioteca',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CasosRoute = CasosRouteImport.update({
+  id: '/casos',
+  path: '/casos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ComparadorRoute = ComparadorRouteImport.update({
+  id: '/comparador',
+  path: '/comparador',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EntrenamientoRoute = EntrenamientoRouteImport.update({
+  id: '/entrenamiento',
+  path: '/entrenamiento',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EstadoMentalRoute = EstadoMentalRouteImport.update({
+  id: '/estado-mental',
+  path: '/estado-mental',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FormulacionRoute = FormulacionRouteImport.update({
+  id: '/formulacion',
+  path: '/formulacion',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProgresoRoute = ProgresoRouteImport.update({
+  id: '/progreso',
+  path: '/progreso',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/administracion': typeof AdministracionRoute
+  '/biblioteca': typeof BibliotecaRoute
+  '/casos': typeof CasosRoute
+  '/comparador': typeof ComparadorRoute
+  '/entrenamiento': typeof EntrenamientoRoute
+  '/estado-mental': typeof EstadoMentalRoute
+  '/formulacion': typeof FormulacionRoute
+  '/progreso': typeof ProgresoRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/administracion': typeof AdministracionRoute
+  '/biblioteca': typeof BibliotecaRoute
+  '/casos': typeof CasosRoute
+  '/comparador': typeof ComparadorRoute
+  '/entrenamiento': typeof EntrenamientoRoute
+  '/estado-mental': typeof EstadoMentalRoute
+  '/formulacion': typeof FormulacionRoute
+  '/progreso': typeof ProgresoRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/administracion': typeof AdministracionRoute
+  '/biblioteca': typeof BibliotecaRoute
+  '/casos': typeof CasosRoute
+  '/comparador': typeof ComparadorRoute
+  '/entrenamiento': typeof EntrenamientoRoute
+  '/estado-mental': typeof EstadoMentalRoute
+  '/formulacion': typeof FormulacionRoute
+  '/progreso': typeof ProgresoRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/administracion'
+    | '/biblioteca'
+    | '/casos'
+    | '/comparador'
+    | '/entrenamiento'
+    | '/estado-mental'
+    | '/formulacion'
+    | '/progreso'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/administracion'
+    | '/biblioteca'
+    | '/casos'
+    | '/comparador'
+    | '/entrenamiento'
+    | '/estado-mental'
+    | '/formulacion'
+    | '/progreso'
+  id:
+    | '__root__'
+    | '/'
+    | '/administracion'
+    | '/biblioteca'
+    | '/casos'
+    | '/comparador'
+    | '/entrenamiento'
+    | '/estado-mental'
+    | '/formulacion'
+    | '/progreso'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AdministracionRoute: typeof AdministracionRoute
+  BibliotecaRoute: typeof BibliotecaRoute
+  CasosRoute: typeof CasosRoute
+  ComparadorRoute: typeof ComparadorRoute
+  EntrenamientoRoute: typeof EntrenamientoRoute
+  EstadoMentalRoute: typeof EstadoMentalRoute
+  FormulacionRoute: typeof FormulacionRoute
+  ProgresoRoute: typeof ProgresoRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +156,75 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/administracion': {
+      id: '/administracion'
+      path: '/administracion'
+      fullPath: '/administracion'
+      preLoaderRoute: typeof AdministracionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/biblioteca': {
+      id: '/biblioteca'
+      path: '/biblioteca'
+      fullPath: '/biblioteca'
+      preLoaderRoute: typeof BibliotecaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/casos': {
+      id: '/casos'
+      path: '/casos'
+      fullPath: '/casos'
+      preLoaderRoute: typeof CasosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/comparador': {
+      id: '/comparador'
+      path: '/comparador'
+      fullPath: '/comparador'
+      preLoaderRoute: typeof ComparadorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/entrenamiento': {
+      id: '/entrenamiento'
+      path: '/entrenamiento'
+      fullPath: '/entrenamiento'
+      preLoaderRoute: typeof EntrenamientoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/estado-mental': {
+      id: '/estado-mental'
+      path: '/estado-mental'
+      fullPath: '/estado-mental'
+      preLoaderRoute: typeof EstadoMentalRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/formulacion': {
+      id: '/formulacion'
+      path: '/formulacion'
+      fullPath: '/formulacion'
+      preLoaderRoute: typeof FormulacionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/progreso': {
+      id: '/progreso'
+      path: '/progreso'
+      fullPath: '/progreso'
+      preLoaderRoute: typeof ProgresoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AdministracionRoute: AdministracionRoute,
+  BibliotecaRoute: BibliotecaRoute,
+  CasosRoute: CasosRoute,
+  ComparadorRoute: ComparadorRoute,
+  EntrenamientoRoute: EntrenamientoRoute,
+  EstadoMentalRoute: EstadoMentalRoute,
+  FormulacionRoute: FormulacionRoute,
+  ProgresoRoute: ProgresoRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

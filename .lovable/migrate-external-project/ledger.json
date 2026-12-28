@@ -1,0 +1,79 @@
+[
+ {
+  "capability": "code and screens (9 sections, Spanish, responsive)",
+  "source": "src/App.tsx, src/styles.css",
+  "outcome": "migrate",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "database schema and access rules (9 tables)",
+  "source": "supabase/schema.sql",
+  "outcome": "migrate",
+  "status": "applied",
+  "next_action": "Schema applied; access rules not yet exercised with a signed-in account"
+ },
+ {
+  "capability": "application records",
+  "source": "none attached; source app never reads or writes data",
+  "outcome": "migrate",
+  "status": "pending",
+  "next_action": "Ask for CSV/JSON exports, or 'Skip for now'"
+ },
+ {
+  "capability": "auth identities",
+  "source": "none attached; sign-in not connected in source",
+  "outcome": "migrate",
+  "status": "pending",
+  "next_action": "Ask for a user export (IDs, emails); source app has no sign-in screen"
+ },
+ {
+  "capability": "authorization (owner/learner roles, row rules)",
+  "source": "supabase/schema.sql",
+  "outcome": "migrate",
+  "status": "applied",
+  "next_action": "Assign owner once an account exists. Source rules let signed-in users read answer_key of approved cases: decide before adding real cases"
+ },
+ {
+  "capability": "uploaded file bytes",
+  "source": "none detected",
+  "outcome": "not_present",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "external providers",
+  "source": "Google Fonts only; Supabase client unused",
+  "outcome": "preserve",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "public endpoints, callbacks, webhooks, schedules",
+  "source": "none detected (daily publishing listed as not yet built)",
+  "outcome": "not_present",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "secrets",
+  "source": "VITE_SUPABASE_URL, VITE_SUPABASE_ANON_KEY",
+  "outcome": "replace",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "cutover",
+  "source": "no published address in the archive",
+  "outcome": "not_present",
+  "status": "verified",
+  "next_action": null
+ },
+ {
+  "capability": "verification",
+  "source": "migration",
+  "outcome": "migrate",
+  "status": "verified",
+  "next_action": null
+ }
+]

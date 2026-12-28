@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Architecture
+- Each screen is its own route file inside one shared shell (`src/components/app-shell.tsx`); demo state that must survive navigation lives in `src/lib/app-state.tsx`, because reloading resets it until it is saved in the database.
+- The app is styled by hand-written classes in `src/styles.css`, without Tailwind's preflight reset, because preflight would change the migrated look.
